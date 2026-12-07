@@ -27,7 +27,7 @@ must obtain a separate **Commercial License**.
 
 The underlying mathematical framework and dynamical safeguard architecture of this project were originally filed under **U.S. Provisional Patent Application No. 63/959,937** (filed January 14, 2026).
 
-Upon the public release of this repository and its accompanying December 10, 2026 Zenodo publication, the foundational Koopman-operator behavioral containment architecture is irrevocably dedicated to the public domain as **Open Prior Art**. This ensures that no third party can monopolize or patent-troll the core mathematical method for edge-based Layer 7 dynamical defense, safeguarding the freedom of independent developers and open-source projects worldwide.
+Upon the public release of this repository and its accompanying December 7, 2026 Zenodo publication, the foundational Koopman-operator behavioral containment architecture is irrevocably dedicated to the public domain as **Open Prior Art**. This ensures that no third party can monopolize or patent-troll the core mathematical method for edge-based Layer 7 dynamical defense, safeguarding the freedom of independent developers and open-source projects worldwide.
 
 ---
 

@@ -2,7 +2,7 @@
 
 Thank you for your interest in **Koopman Edge Shield V2**.
 
-This repository serves as the **official reproducible reference implementation** accompanying our December 10, 2026 Zenodo publication and U.S. Provisional Patent Application No. 63/959,937.
+This repository serves as the **official reproducible reference implementation** accompanying our December 7, 2026 Zenodo publication and U.S. Provisional Patent Application No. 63/959,937.
 
 ## No External Pull Requests
 

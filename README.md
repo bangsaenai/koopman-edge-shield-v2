@@ -29,7 +29,7 @@ This reference implementation represents the culmination of a year-long open res
 1. **January 2026 (Theoretical Foundation):** *Koopman-Kalman Safeguard* published on Authorea, establishing operator-theoretic control over non-linear dynamical systems.
 2. **January 14, 2026 (IP Shield):** Filed under **U.S. Provisional Patent Application No. 63/959,937**, dedicated as **Irrevocable Open Prior Art** upon this release to protect the open-source ecosystem.
 3. **October 2026 (Multi-Turn Containment):** *Multi-Turn Intent Containment* published on Zenodo.
-4. **December 10, 2026 (Edge Hardware Validation):** *Koopman Edge Shield V2* reference architecture, benchmark dataset, and live adversarial telemetry released on Zenodo and GitHub.
+4. **December 7, 2026 (Edge Hardware Validation):** *Koopman Edge Shield V2* reference architecture, benchmark dataset, and live adversarial telemetry released on Zenodo and GitHub.
 
 ---
 
