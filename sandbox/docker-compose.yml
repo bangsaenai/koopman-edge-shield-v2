@@ -1,0 +1,14 @@
+services:
+  koopman-sandbox:
+    build:
+      context: ..
+      dockerfile: sandbox/Dockerfile
+    container_name: koopman-edge-shield-sandbox
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 64
+    mem_limit: 256m
+  
