@@ -1,4 +1,4 @@
-﻿# Koopman Edge Shield V2
+# Koopman Edge Shield V2
 
 **Deterministic, White-Box Dynamical Layer 7 Defense on 15W Edge Hardware**
 
@@ -13,12 +13,12 @@
 
 ## Core Capabilities & Proven Metrics
 
-* **White-Box Mathematical Explainability:** Every decision is governed by an instantaneous prediction residual $r_{i,t} = \Vert{}\mathbf{z}_{t+1} - \mathbf{K}\mathbf{z}_t\Vert{}_2$â€”zero black-box neural networks, zero opaque heuristics.
-* **Sub-Millisecond Core Evaluation:** `0.50 ms` core matrix evaluation latency (`1â€“8 ms` end-to-end under concurrent socket tarpit contention on 15W Jetson Nano), sustaining **4,635 req/sec** with **0.00% false positives** on legitimate human traffic.
+* **White-Box Mathematical Explainability:** Every decision is governed by an instantaneous prediction residual $r_{i,t} = \Vert{}\mathbf{z}_{t+1} - \mathbf{K}\mathbf{z}_t\Vert{}_2$—zero black-box neural networks, zero opaque heuristics.
+* **Sub-Millisecond Core Evaluation:** `0.50 ms` core matrix evaluation latency (`1–8 ms` end-to-end under concurrent socket tarpit contention on 15W Jetson Nano), sustaining **4,635 req/sec** with **0.00% false positives** on legitimate human traffic.
 * **Progressive Multi-Regime Containment:**
   * **Human Manifold ($r_{i,t} < 0.20$):** Zero-friction pass-through. No CAPTCHAs, no tracking cookies.
-  * **Active Deception ($1.50 \le r_{i,t} < 2.50$):** Low-latency behavioral probing and synthetic payload deception (`175â€“425 ms`).
-  * **Asymmetric Socket Tarpit ($r_{i,t} \ge 2.50$):** Traps confirmed bots, vulnerability scanners, and unauthorized crawlers at the OS socket layer (`500â€“2500 ms` per step, 10-minute progressive lockdown).
+  * **Active Deception ($1.50 \le r_{i,t} < 2.50$):** Low-latency behavioral probing and synthetic payload deception (`175–425 ms`).
+  * **Asymmetric Socket Tarpit ($r_{i,t} \ge 2.50$):** Traps confirmed bots, vulnerability scanners, and unauthorized crawlers at the OS socket layer (`500–2500 ms` per step, 10-minute progressive lockdown).
 * **Open Web Sovereignty Mission:** Built to empower independent publishers, researchers, and public-interest infrastructure to defend against automated data harvesting without surrendering privacy or autonomy to centralized cloud monopolies.
 
 ---
