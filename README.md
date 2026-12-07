@@ -46,7 +46,7 @@ koopman-edge-shield-v2/
 ├── sandbox/                 # Multi-arch Docker Compose testbed (Human vs. Multi-Step Bot)
 ├── tests/                   # Cross-architecture parity tests (ARM64 / x86_64 golden dataset)
 └── matrices/                # Koopman K-ref  
-
+```
 Quick Verification (One-Command Test)
 Verify deterministic cross-architecture parity (ARM64 Jetson Nano <-> x86_64), sub-millisecond evaluation latency, and live L7 phase-space containment in a single command:
 
