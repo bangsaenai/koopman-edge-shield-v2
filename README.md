@@ -50,7 +50,7 @@ koopman-edge-shield-v2/
 
 ## Quick Verification (One-Command Test)
 
-Verify deterministic cross-architecture parity (`ARM64` Jetson Nano $\leftrightarrow$ `x86_64`), sub-millisecond evaluation latency, and live L7 phase-space containment in a single command:
+Verify deterministic cross-architecture parity (`ARM64` Jetson Nano <-> `x86_64`), sub-millisecond evaluation latency, and live L7 phase-space containment in a single command:
 
 ### Option A: Isolated Read-Only Docker Sandbox (Recommended)
 ```bash
